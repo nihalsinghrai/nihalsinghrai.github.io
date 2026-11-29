@@ -8,7 +8,7 @@ btn.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';root
 var f=document.getElementById('f');if(!f)return;
 var msg=document.getElementById('msg'),go=f.querySelector('button[type=submit]'),busy=false;
 /* Web3Forms access keys are public by design. Restrict the key to your domain in the Web3Forms dashboard. */
-var KEY='YOUR_WEB3FORMS_ACCESS_KEY',TO='contact.nihalsinghrai@gmail.com';
+var KEY='24697391-de41-4412-ac99-537e02656fa9',TO='contact.nihalsinghrai@gmail.com';
 f.addEventListener('submit',function(e){
 e.preventDefault();if(busy)return;
 var d=new FormData(f),ok=true;
