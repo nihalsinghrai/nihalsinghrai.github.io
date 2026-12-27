@@ -1,5 +1,7 @@
 # Nihal Singh Rai: portfolio website
 
+Built by **Nihal Singh Rai**, Automation Developer · [Portfolio](https://nihalsinghrai.github.io) · [GitHub](https://github.com/nihalsinghrai) · [LinkedIn](https://www.linkedin.com/in/nihalsinghrai/)
+
 Static site (HTML, CSS, JavaScript). No build step, no paid hosting.
 
 **Live site:** https://nihalsinghrai.github.io/
